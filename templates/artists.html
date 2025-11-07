@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artists</title>
+</head>
+<body>
+    <h1>Artists</h1>
+
+    <div>
+        {%for artist in artists%}
+        <p>
+        Name: {{artist.name}}<br>
+        Genre: {{artist.genre}}<br>
+        <a href="/artists/{{artist.id}}">Click to view artist details!</a><br>
+        <br><br><br>
+        </p>
+        {% endfor %}
+    </div>
+
+</body>
+</html>

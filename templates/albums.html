@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albums</title>
+</head>
+<body>
+    <h1>Albums</h1>
+
+    <div>
+        {%for album in albums%}
+        <p>
+        Title: {{album.title}}<br>
+        Released: {{album.release_year}}<br>
+        <a href="/albums/{{album.id}}">Click to view album details!</a>
+        <br><br><br>
+        </p>
+        {% endfor %}
+    </div>
+    <div>
+        <a href="/new">Click to add a new album!</a>
+    </div>
+
+</body>
+</html>
